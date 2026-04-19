@@ -1,0 +1,87 @@
+.lanyard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 480px;
+  user-select: none;
+  overflow: visible;
+}
+
+/* SVG rope canvas */
+.lanyard__rope-svg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 480px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+/* ID Card */
+.lanyard__card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: -135px;
+  width: 270px;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: grab;
+  will-change: transform;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.lanyard__card:active {
+  cursor: grabbing;
+}
+
+.lanyard__card-img {
+  width: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* Hole at top — sits behind the SVG clip ring */
+.lanyard__card-hole {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+/* Hint */
+.lanyard__hint {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .lanyard {
+    height: 420px;
+    /* Clip the strap from bleeding above the lanyard container so it
+       doesn't overlap the "View Portfolio" button. Allow overflow on
+       left, right, and bottom so drag physics still work. */
+    clip-path: inset(0 -500px -500px -500px);
+  }
+
+  .lanyard__rope-svg {
+    width: 380px;
+  }
+}

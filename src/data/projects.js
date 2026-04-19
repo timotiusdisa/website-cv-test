@@ -1,0 +1,115 @@
+const projects = [
+  {
+    id: 1,
+    slug: 'rekam-health-app',
+    title: 'Rekam Health App',
+    category: 'Mobile',
+    thumbnail: 'https://picsum.photos/seed/rekam-health/800/600',
+    shortDesc: 'Aplikasi kesehatan untuk membantu pasien memantau rekam medis dan jadwal konsultasi dokter secara digital.',
+    role: 'UI/UX Designer',
+    timeline: 'Jan – Apr 2024',
+    tools: ['Figma', 'Maze', 'FigJam'],
+    problem: 'Pasien kesulitan mengakses rekam medis mereka dan sering melewatkan jadwal konsultasi karena sistem yang tersebar dan tidak terintegrasi.',
+    process: [
+      {
+        step: 'Research & Discovery',
+        content: 'Melakukan user interview dengan 12 pasien dan 5 dokter. Menemukan pain point utama: 78% pasien tidak tahu cara mengakses rekam medis online mereka.',
+        image: 'https://picsum.photos/seed/rekam-research/1200/700',
+      },
+      {
+        step: 'Wireframing',
+        content: 'Membuat low-fidelity wireframe untuk 14 layar utama. Fokus pada navigation flow yang intuitif dan hierarki informasi yang jelas.',
+        image: 'https://picsum.photos/seed/rekam-wire/1200/700',
+      },
+      {
+        step: 'Prototyping',
+        content: 'Iterasi 3 putaran prototype dengan usability testing. Task completion rate naik dari 61% ke 89% setelah revisi kedua.',
+        image: 'https://picsum.photos/seed/rekam-proto/1200/700',
+      },
+      {
+        step: 'Final Design',
+        content: 'Desain final dengan design system lengkap: 47 komponen, 6 warna sistem, dan dark mode. Siap handoff ke developer.',
+        image: 'https://picsum.photos/seed/rekam-final/1200/700',
+      },
+    ],
+    results: 'Waktu pencarian rekam medis berkurang 64%. Tingkat kepuasan pengguna 4.7/5 berdasarkan pilot test dengan 200 pengguna.',
+    featured: true,
+    order: 1,
+  },
+  {
+    id: 2,
+    slug: 'warung-pintar-dashboard',
+    title: 'Warung Pintar Dashboard',
+    category: 'Web',
+    thumbnail: 'https://picsum.photos/seed/warung-dash/800/600',
+    shortDesc: 'Dashboard manajemen stok dan penjualan untuk jaringan warung kelontong berbasis data real-time.',
+    role: 'Lead UI/UX Designer',
+    timeline: 'Jun – Sep 2024',
+    tools: ['Figma', 'Notion', 'Hotjar', 'Lyssna'],
+    problem: 'Pemilik warung tidak bisa memantau stok dan penjualan secara efisien. Rata-rata mereka menghabiskan 2 jam/hari untuk rekap manual di buku tulis.',
+    process: [
+      {
+        step: 'Research & Discovery',
+        content: 'Observasi langsung di 8 warung di Jakarta dan Bandung. Melakukan contextual inquiry untuk memahami alur kerja harian pemilik warung.',
+        image: 'https://picsum.photos/seed/warung-research/1200/700',
+      },
+      {
+        step: 'Wireframing',
+        content: 'Membuat information architecture dan user flow untuk 3 tipe pengguna: pemilik, kasir, dan admin gudang.',
+        image: 'https://picsum.photos/seed/warung-wire/1200/700',
+      },
+      {
+        step: 'Prototyping',
+        content: 'High-fidelity prototype dengan fitur filter, sorting, dan chart interaktif. Usability test dengan 9 pemilik warung nyata.',
+        image: 'https://picsum.photos/seed/warung-proto/1200/700',
+      },
+      {
+        step: 'Final Design',
+        content: 'Responsive dashboard dengan mode ringkas untuk layar kecil. Komponen data-dense yang tetap terbaca di resolusi 1024px.',
+        image: 'https://picsum.photos/seed/warung-final/1200/700',
+      },
+    ],
+    results: 'Waktu rekap harian turun dari 120 menit ke 18 menit. Error stok berkurang 41% dalam 2 bulan pertama penggunaan.',
+    featured: true,
+    order: 2,
+  },
+  {
+    id: 3,
+    slug: 'karir-onboarding-flow',
+    title: 'Karir.id Onboarding Flow',
+    category: 'UX Research',
+    thumbnail: 'https://picsum.photos/seed/karir-on/800/600',
+    shortDesc: 'Redesain alur onboarding platform rekrutmen untuk meningkatkan completion rate pendaftaran pencari kerja.',
+    role: 'UX Researcher & Designer',
+    timeline: 'Oct – Dec 2023',
+    tools: ['Figma', 'Dovetail', 'Optimal Workshop', 'Maze'],
+    problem: 'Completion rate onboarding hanya 34% — lebih dari separuh pengguna baru drop off sebelum mengisi profil lengkap mereka.',
+    process: [
+      {
+        step: 'Research & Discovery',
+        content: 'Analisis funnel drop-off dengan Mixpanel. Ditemukan 67% abandonment terjadi di langkah upload CV. Exit survey ke 340 pengguna yang drop off.',
+        image: 'https://picsum.photos/seed/karir-research/1200/700',
+      },
+      {
+        step: 'Wireframing',
+        content: 'Merancang ulang alur menjadi 4 langkah dari 9 langkah sebelumnya. Progress indicator yang jelas dan opsi simpan nanti di setiap langkah.',
+        image: 'https://picsum.photos/seed/karir-wire/1200/700',
+      },
+      {
+        step: 'Prototyping',
+        content: 'A/B test 2 varian prototype. Varian B dengan micro-copy yang lebih ramah dan tooltips kontekstual menang dengan margin signifikan.',
+        image: 'https://picsum.photos/seed/karir-proto/1200/700',
+      },
+      {
+        step: 'Final Design',
+        content: 'Desain final diimplementasikan dengan animasi transisi antar langkah yang smooth dan validasi form real-time.',
+        image: 'https://picsum.photos/seed/karir-final/1200/700',
+      },
+    ],
+    results: 'Onboarding completion rate naik dari 34% ke 71%. Waktu penyelesaian rata-rata turun dari 11 menit ke 4.2 menit.',
+    featured: true,
+    order: 3,
+  },
+]
+
+export default projects

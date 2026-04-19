@@ -1,0 +1,121 @@
+.lf {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 480px;
+  user-select: none;
+  overflow: visible;
+}
+
+/* SVG strap */
+.lf__svg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 500px;
+  height: 480px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+/* Card wrapper — react-spring animates this */
+.lf__card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  margin-left: -135px;
+  width: 270px;
+  cursor: grab;
+  will-change: transform;
+  /* 3-D perspective on the wrapper so the flip looks deep */
+  perspective: 1000px;
+}
+
+.lf__card:active { cursor: grabbing; }
+
+/* The inner flip container */
+.lf__inner {
+  position: relative;
+  width: 100%;
+  /* height will be determined by the front image */
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.lf__inner--flipped {
+  transform: rotateY(180deg);
+}
+
+/* Both faces */
+.lf__front,
+.lf__back {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* FRONT — just the image */
+.lf__front {
+  width: 100%;
+}
+
+.lf__front img {
+  width: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+/* BACK — contact info */
+.lf__back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1.75rem;
+  gap: 0.5rem;
+}
+
+.lf__back-role {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--font-mono);
+  margin: 0;
+}
+
+.lf__back-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.25rem;
+}
+
+.lf__back-divider {
+  width: 32px;
+  height: 2px;
+  background: #111;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.lf__back-link {
+  font-size: 0.72rem;
+  color: #555;
+  font-family: var(--font-mono);
+  text-decoration: none;
+}
+
+.lf__back-link:hover {
+  color: #111;
+}
